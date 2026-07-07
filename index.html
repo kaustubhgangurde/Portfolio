@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaustubh Gangurde | Robotics & Embedded Systems</title>
+    <meta name="description" content="Portfolio of Kaustubh Gangurde, Robotics Engineering student specializing in embedded systems, ML, and automation.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23111111'/><circle cx='50' cy='50' r='30' fill='none' stroke='%23E56B30' stroke-width='10'/></svg>">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+    
+    <meta property="og:title" content="Kaustubh Gangurde | Robotics Engineer">
+    <meta property="og:description" content="Fourth-year B.Tech student in Robotics and Automation Engineering building intelligent hardware.">
+    <meta property="og:type" content="website">
+</head>
+<body>
+    <div class="cursor-crosshair" id="custom-cursor"></div>
+    
+    <nav class="nav-minimal">
+        <div class="nav-content">
+            <span class="mono-label">KG // 2026</span>
+            <div class="nav-links">
+                <a href="#work">Work</a>
+                <a href="#experience">Experience</a>
+                <a href="#skills">Skills</a>
+                <a href="#certificates">Certificates</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <h1 class="hero-title">Kaustubh Gangurde</h1>
+            <p class="hero-status mono-label">> STATUS: B.Tech Student in Robotics & Automation @ LPU</p>
+            <p class="hero-description">
+                Building embedded systems, intelligent robots, and context-aware tech. 
+                Preparing for graduate studies in robotics & AI to push the boundaries of automation.
+            </p>
+            <div class="hero-contact mono-label">
+                <a href="mailto:kaustbhgangurde15@gmail.com" class="link-hover">Email</a>
+                <span class="separator">|</span>
+                <a href="https://linkedin.com/in/kaustubh-gangurde-a0943122b" target="_blank" class="link-hover">LinkedIn</a>
+                <span class="separator">|</span>
+                <a href="https://github.com/kaustubhgangurde" target="_blank" class="link-hover">GitHub</a>
+            </div>
+            <a href="12404266_KaustubhGangurde.pdf" target="_blank" class="btn">View / Download CV</a>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- Selected Work Section -->
+        <section class="projects" id="work">
+            <h2 class="section-title">Selected Work</h2>
+            
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <article class="project-card pcb-card">
+                    <div class="pcb-traces">
+                        <svg class="trace trace-top-left" viewBox="0 0 50 50" fill="none">
+                            <path d="M0 25 H25 V0" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="25" cy="0" r="2" fill="currentColor"/>
+                        </svg>
+                        <svg class="trace trace-bottom-right" viewBox="0 0 50 50" fill="none">
+                            <path d="M50 25 H25 V50" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="25" cy="50" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">AI-Enabled Smart Glove</h3>
+                            <span class="project-year mono-label">2026</span>
+                        </div>
+                        <p class="project-sub mono-label">Assistive Technology — Context-Aware Sign Language to Speech</p>
+                        <div class="project-diagram">
+                            <svg viewBox="0 0 400 150" fill="none" class="diagram-svg">
+                                <rect x="20" y="50" width="60" height="50" rx="4" stroke="currentColor" stroke-width="1.5" />
+                                <text x="50" y="78" fill="currentColor" text-anchor="middle" class="mono-label" font-size="10">GLOVE</text>
+                                
+                                <path d="M80 75 L150 75" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" />
+                                
+                                <rect x="150" y="40" width="80" height="70" rx="4" stroke="currentColor" stroke-width="1.5" />
+                                <text x="190" y="78" fill="currentColor" text-anchor="middle" class="mono-label" font-size="10">ESP32</text>
+                                
+                                <path d="M230 75 L300 75" stroke="currentColor" stroke-width="1.5" />
+                                <polygon points="295 70, 305 75, 295 80" fill="currentColor"/>
+                                
+                                <rect x="300" y="50" width="80" height="50" rx="4" stroke="currentColor" stroke-width="1.5" />
+                                <text x="340" y="72" fill="currentColor" text-anchor="middle" class="mono-label" font-size="10">GEMINI</text>
+                                <text x="340" y="86" fill="currentColor" text-anchor="middle" class="mono-label" font-size="10">2.0</text>
+                            </svg>
+                        </div>
+                        <div class="project-desc">
+                            <p>Designed a smart glove with 5 flex sensors and an MPU6050 IMU to capture real-time American Sign Language gestures via an ESP32-based acquisition pipeline.</p>
+                            <p>Integrated a self-trained scikit-learn classifier with Google Gemini 2.0 to contextualize recognized letters into grammatically correct, multilingual speech output.</p>
+                            <p>Achieved <strong>94.7% classification accuracy</strong> across all 26 ASL letters with sub-millisecond inference latency.</p>
+                        </div>
+                        <div class="project-tech mono-label">
+                            <span>Embedded Systems</span>
+                            <span>Machine Learning</span>
+                            <span>ESP32</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card pcb-card">
+                    <div class="pcb-traces">
+                        <svg class="trace trace-top-right" viewBox="0 0 50 50" fill="none">
+                            <path d="M50 25 H25 V0" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="25" cy="0" r="2" fill="currentColor"/>
+                        </svg>
+                        <svg class="trace trace-bottom-left" viewBox="0 0 50 50" fill="none">
+                            <path d="M0 25 H25 V50" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="25" cy="50" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">V.I.S.A.G.E</h3>
+                            <span class="project-year mono-label">2025–2026</span>
+                        </div>
+                        <p class="project-sub mono-label">Voice-Interactive Expressive Animatronic Robot Head</p>
+                        <div class="project-diagram">
+                            <svg viewBox="0 0 400 150" fill="none" class="diagram-svg">
+                                <circle cx="200" cy="75" r="40" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" />
+                                <rect x="180" y="65" width="40" height="20" rx="2" stroke="currentColor" stroke-width="1.5" />
+                                <line x1="200" y1="35" x2="200" y2="115" stroke="currentColor" stroke-width="1.5" />
+                                <text x="250" y="60" fill="currentColor" class="mono-label" font-size="10">21-DOF</text>
+                                <text x="250" y="75" fill="currentColor" class="mono-label" font-size="10">PCA9685</text>
+                                <text x="250" y="90" fill="currentColor" class="mono-label" font-size="10">60 FPS LOOP</text>
+                            </svg>
+                        </div>
+                        <div class="project-desc">
+                            <p>Architected a 21-DOF animatronic robotic head using servo-based actuation and embedded systems.</p>
+                            <p>Synchronized a real-time control system (60 FPS) with state machines for motion control, facial expressions, and human-robot interaction.</p>
+                            <p>Fabricated and integrated a 3D printed mechanical structure, circuit-controlled actuators, and power system.</p>
+                        </div>
+                        <div class="project-tech mono-label">
+                            <span>Humanoid Robotics</span>
+                            <span>Servo Control</span>
+                            <span>3D Printing</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card pcb-card">
+                    <div class="pcb-traces">
+                        <svg class="trace trace-top-left" viewBox="0 0 50 50" fill="none">
+                            <path d="M0 25 H25 V0" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="25" cy="0" r="2" fill="currentColor"/>
+                        </svg>
+                        <svg class="trace trace-bottom-right" viewBox="0 0 50 50" fill="none">
+                            <path d="M50 25 H25 V50" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="25" cy="50" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">Bird Drone</h3>
+                            <span class="project-year mono-label">2023–2024</span>
+                        </div>
+                        <p class="project-sub mono-label">Flapping Wing UAV</p>
+                        <div class="project-diagram">
+                            <svg viewBox="0 0 400 150" fill="none" class="diagram-svg">
+                                <path d="M150 75 Q200 40 250 75 Q200 110 150 75" fill="none" stroke="currentColor" stroke-width="1.5" />
+                                <line x1="200" y1="45" x2="200" y2="105" stroke="currentColor" stroke-width="1.5" />
+                                <text x="100" y="80" fill="currentColor" text-anchor="middle" class="mono-label" font-size="10">ESP32-CAM</text>
+                                <path d="M125 75 L145 75" stroke="currentColor" stroke-width="1.5" />
+                            </svg>
+                        </div>
+                        <div class="project-desc">
+                            <p>Constructed a flapping-wing drone (UAV) using lightweight 3D printed components.</p>
+                            <p>Operated the drone using a custom mobile app connected via the ESP32-CAM's WiFi to view live video and control in real time.</p>
+                            <p>Stabilized the mechanical structure and actuation system for reliable flight.</p>
+                        </div>
+                        <div class="project-tech mono-label">
+                            <span>Aerial Robotics</span>
+                            <span>Wireless Control</span>
+                            <span>ESP32-CAM</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card pcb-card">
+                    <div class="pcb-traces">
+                        <svg class="trace trace-top-right" viewBox="0 0 50 50" fill="none">
+                            <path d="M50 25 H25 V0" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="25" cy="0" r="2" fill="currentColor"/>
+                        </svg>
+                        <svg class="trace trace-bottom-left" viewBox="0 0 50 50" fill="none">
+                            <path d="M0 25 H25 V50" stroke="currentColor" stroke-width="1"/>
+                            <circle cx="25" cy="50" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-title">RFID Industrial System</h3>
+                            <span class="project-year mono-label">2023</span>
+                        </div>
+                        <p class="project-sub mono-label">Attendance & Machine Control</p>
+                        <div class="project-diagram">
+                            <svg viewBox="0 0 400 150" fill="none" class="diagram-svg">
+                                <rect x="50" y="55" width="40" height="40" stroke="currentColor" stroke-width="1.5" />
+                                <text x="70" y="80" fill="currentColor" text-anchor="middle" class="mono-label" font-size="10">RFID</text>
+                                
+                                <path d="M100 75 L150 75" stroke="currentColor" stroke-width="1.5" />
+                                <polygon points="145 70, 155 75, 145 80" fill="currentColor"/>
+                                
+                                <rect x="155" y="55" width="60" height="40" stroke="currentColor" stroke-width="1.5" />
+                                <text x="185" y="80" fill="currentColor" text-anchor="middle" class="mono-label" font-size="10">NodeMCU</text>
+                                
+                                <path d="M225 75 L275 75" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" />
+                                
+                                <path d="M285 75 Q305 50 335 75 Q365 100 335 75" fill="none" stroke="currentColor" stroke-width="1.5" />
+                                <text x="310" y="70" fill="currentColor" text-anchor="middle" class="mono-label" font-size="10">CLOUD</text>
+                            </svg>
+                        </div>
+                        <div class="project-desc">
+                            <p>Developed an embedded access-control system for industrial machinery using RFID and NodeMCU.</p>
+                            <p>Connected circuit-based control with cloud logging (Google Sheets) for real-time monitoring.</p>
+                            <p>Reduced unauthorized machine usage and improved documentation of access records.</p>
+                        </div>
+                        <div class="project-tech mono-label">
+                            <span>Industrial Automation</span>
+                            <span>IoT</span>
+                            <span>Circuit Design</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- Experience & Education Section -->
+        <section class="experience" id="experience">
+            <h2 class="section-title">Experience & Education</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-meta mono-label">Jun 2025 – Jul 2025</div>
+                    <div class="timeline-content">
+                        <h3>Robotics & Automation Intern</h3>
+                        <p class="mono-label subtitle-accent">Kuro Systems Pvt. Ltd., Nashik</p>
+                        <ul>
+                            <li>Engineered and simulated 6-DOF industrial robot workflows using teach pendant-based control systems.</li>
+                            <li>Automated machinery operations using programmable controllers, reducing manual intervention.</li>
+                            <li>Streamlined robotic control interfaces, improving usability and operator efficiency.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-meta mono-label">Apr 2024 – Jul 2024</div>
+                    <div class="timeline-content">
+                        <h3>Robotics Intern</h3>
+                        <p class="mono-label subtitle-accent">Technokraft Industries Pvt. Ltd., Mumbai</p>
+                        <ul>
+                            <li>Programmed industrial robots and generated optimized toolpaths using SprutCAMX.</li>
+                            <li>Drafted mechanical components and technical drawings using AutoCAD.</li>
+                            <li>Improved shop floor efficiency through targeted automation initiatives.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item education-item">
+                    <div class="timeline-meta mono-label">Aug 2024 – Present</div>
+                    <div class="timeline-content">
+                        <h3>B.Tech in Robotics and Automation Engineering</h3>
+                        <p class="mono-label subtitle-accent">Lovely Professional University</p>
+                        <p class="small-text">CGPA 7.92/10</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item education-item">
+                    <div class="timeline-meta mono-label">Sep 2021 – Apr 2024</div>
+                    <div class="timeline-content">
+                        <h3>Diploma in Mechatronics & Smart Factory</h3>
+                        <p class="mono-label subtitle-accent">Nettur Technical Training Foundation</p>
+                        <p class="small-text">CGPA 9.02/10</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- Skills Section -->
+        <section class="skills" id="skills">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid mono-label">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <p>Embedded C, C++, Python, MicroPython</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Core Areas</h3>
+                    <p>Embedded Systems, Machine Learning, Robotics & Automation, 3D Printing & CAD</p>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Platforms</h3>
+                    <p>MATLAB, ROS, Proteus, SolidWorks, Fusion 360, AutoCAD, SprutCAMX</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="divider"></div>
+
+        <!-- Certificates Section -->
+        <section class="certificates" id="certificates">
+            <h2 class="section-title">Certificates</h2>
+            <div class="research-item pcb-card">
+                <div class="project-content">
+                    <ul>
+                        <li><strong>Fundamentals of Robotics & Industrial Automation</strong> — Coursera (L&T EduTech), Jan 2026</li>
+                        <li><strong>AutomateX: Mastering PLCs for Industrial Automation</strong> — LPU, Jul 2025</li>
+                        <li><strong>ROS2 Using Python</strong> — Udemy, Jun 2025</li>
+                        <li><strong>Level 5 Diploma in Mechanical Engineering</strong> — NOCN, Aug 2024</li>
+                        <li><strong>Technician Instrumentation</strong> — NSDC, Dec 2023</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Section -->
+        <section class="research" id="research">
+            <h2 class="section-title">Research & Publications</h2>
+            <div class="research-item pcb-card">
+                <div class="project-content">
+                    <div class="project-header">
+                        <h3>Simulation Studies on Deep Learning Models for Intracranial Neoplasm Imaging</h3>
+                        <span class="mono-label">2026 | Conference Paper</span>
+                    </div>
+                    <div class="project-desc">
+                        <ul>
+                            <li>Analyzed and trained CNN architectures (Xception, VGG19, InceptionResNetV2) for brain tumor classification.</li>
+                            <li>Compared architectures on training efficiency, convergence behavior, and classification performance.</li>
+                            <li>Conducted data preprocessing, model evaluation, and performance analysis using Python.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content mono-label">
+            <p>Kaustubh Gangurde © <span id="year">2026</span></p>
+            <div class="footer-links">
+                <a href="mailto:kaustbhgangurde15@gmail.com" class="link-hover">Email</a>
+                <a href="https://linkedin.com/in/kaustubh-gangurde-a0943122b" target="_blank" class="link-hover">LinkedIn</a>
+                <a href="https://github.com/kaustubhgangurde" target="_blank" class="link-hover">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
